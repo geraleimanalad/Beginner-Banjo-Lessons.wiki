@@ -10,7 +10,7 @@ BEGINNER 5 STRING BANJO - Learn Banjo From The Very Beginning - Banjo
 
     Have taught along with National Touring Bands in Workshops all across the US and South America
 
-    The most in depth [Beginner Banjo Course](www.udemy.com/course/beginner-5-string-banjo-online-banjo-lessons-learn-banjo-online-banjo/) Online Banjo Lessons
+    The most in depth Beginner Banjo Course Online Banjo Lessons
 
 Why take a banjo course from this guy?
 
@@ -40,7 +40,7 @@ Who is the target audience for this Banjo course?
 
     Those who play banjo now but wish it was better at playing the banjo
 
-    Those who are ingrained in the way they taught themselves how to [play the banjo](www.udemy.com/course/beginner-5-string-banjo-online-banjo-lessons-learn-banjo-online-banjo/), but realize now that they need to go back and re-learn how to play banjo the correct way.
+    Those who are ingrained in the way they taught themselves how to play the banjo, but realize now that they need to go back and re-learn how to play banjo the correct way.
 
     Great for all ages - Kids and Adults too
 
